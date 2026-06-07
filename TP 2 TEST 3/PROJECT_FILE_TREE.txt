@@ -1,0 +1,33 @@
+- README.md
++ datasets
+  + cleaned
+    - hydroguard_combined_model_data.csv
+    - hydroguard_combined_model_data.xlsx
+    - hydroguard_infrastructure_cleaned.csv
+    - hydroguard_infrastructure_cleaned.xlsx
+    - hydroguard_water_quality_cleaned.csv
+    - hydroguard_water_quality_cleaned.xlsx
+  + raw
+    - water_leak_raw.csv
+    - water_potability_raw.csv
++ models
+  - hydroguard_risk_model.pkl
++ notebooks
+  - HydroGuard_AI_Data_Cleaning.ipynb
+  - HydroGuard_AI_Group_Data_Analysis.ipynb
++ outputs
+  - HydroGuard_Visualisations.xlsx
++ presentations
+  - HydroGuard_AI_Presentation.pptx
++ reports
+  - HydroGuard_AI_Report.docx
++ scripts
+  - hydroguard_analysis.py
+  - train_model.py
++ visualizations
+  - chart1_pressure_distribution.png
+  - chart2_flow_vs_pressure.png
+  - chart3_crisis_risk_pie.png
+  - chart4_turbidity_by_safety.png
+  - chart5_prediction_results.png
+  - chart6_dashboard_summary.png

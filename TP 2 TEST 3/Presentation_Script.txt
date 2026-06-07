@@ -1,0 +1,94 @@
+HYDROGUARD AI – SHORT PRESENTATION SCRIPT (10–12 min)
+============================================================
+
+GROUP: SS Mathonsi | Tshabalala | Zwana A | T Ngongoma
+NOTEBOOK: notebooks/HydroGuard_AI_Teams_Presentation.ipynb
+
+============================================================
+OPENING – SS Mathonsi (20 sec)
+============================================================
+
+"Good day. We are SS Mathonsi, Tshabalala, Zwana A, and T Ngongoma.
+
+We present HydroGuard AI — a water crisis prediction system using the Water Leak Dataset only.
+
+We will cover the problem statement, why we chose the dataset, data understanding, and data cleaning. All work is in our Jupyter Notebook."
+
+============================================================
+PART 1: PROBLEM STATEMENT – SS Mathonsi (1 min)
+============================================================
+
+"Many communities face water crises from hidden leaks, abnormal flow, and old pipes. Problems are usually found too late.
+
+Most systems are reactive — they act after damage happens.
+
+HydroGuard AI uses Machine Learning on pressure and flow data to predict crisis risk early and support proactive water management.
+
+Over to Zwana A."
+
+============================================================
+PART 2: WHY WE CHOSE THE DATASET – Zwana A (1 min)
+============================================================
+
+"We chose the Water Leak Dataset because:
+
+It matches our problem — it has pressure, flow, and leak status.
+It gives us the 3 columns required by the assignment.
+It works for cleaning, charts, and machine learning.
+
+We renamed the columns:
+Pressure → Pressure_Level
+Flow Rate → Water_Flow
+Leak Status → Crisis_Risk
+
+Over to T Ngongoma for data understanding."
+
+============================================================
+PART 4: DATA UNDERSTANDING – T Ngongoma (3 min)
+============================================================
+
+[Run Part 3 setup cell, then Part 4 cells]
+
+"We loaded water_leak_raw.csv — 353 rows and 8 columns."
+
+"We checked the first rows, data types, and missing values. Pressure has 2 missing values. The Unused Column is empty."
+
+"We summarised Pressure and Flow Rate with describe(), and counted Leak Status — mostly Low, some Medium and High."
+
+"Our scatter plot shows higher pressure and flow often link to High leak status."
+
+"Summary: we have 8 columns but need 3; some missing pressure values; three risk levels."
+
+"Over to Tshabalala for cleaning."
+
+============================================================
+PART 5: DATA CLEANING – Tshabalala (3 min)
+============================================================
+
+[Run Part 5 cells]
+
+"We kept 3 columns only and renamed them — because the assignment needs 3 key variables."
+
+"We removed missing rows — 353 down to 351 — because all 3 values must be complete."
+
+"We removed duplicates — 351 down to 348 — to avoid counting records twice."
+
+"We standardised labels to Low, Medium, and High."
+
+"Final cleaned data: 348 rows, 3 columns. Counts: 244 Low, 76 Medium, 28 High."
+
+"We saved it as water_leak_cleaned.csv."
+
+============================================================
+PART 6 & 7: CHARTS + CLOSE – SS Mathonsi (1 min)
+============================================================
+
+[Run Part 6 chart cells]
+
+"Our charts show pressure distribution, flow vs pressure by risk, and crisis risk proportions."
+
+"To conclude: we identified the problem, chose the Water Leak Dataset, understood the raw data, and cleaned it to 348 usable records ready for prediction.
+
+Thank you. Any questions?"
+
+============================================================
